@@ -1,0 +1,281 @@
+header {
+  display: flex;
+  align-items: center;
+}
+
+header a {
+  flex-grow: 1;
+}
+header img {
+  flex-grow: 1;
+}
+
+img {
+  width: 100%;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  margin-right: 10px;
+  flex-grow: 5;
+}
+nav a {
+  margin-left: 5px;
+  margin-right: 5px;
+}
+nav ul {
+  list-style: none;
+  font-size: medium;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.row-with-container-margins {
+  margin-left: 15px;
+  margin-right: 15px;
+}
+
+.row-with-container-bigger-margins {
+  margin-left: 30px;
+  margin-right: 30px;
+}
+
+.new-collection-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.collection-grid img {
+  width: 100%;
+}
+
+.collection-image-info {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+.features-and-actions {
+  display: flex;
+  margin-top: 10px;
+}
+
+.feature-tile {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-left: 10px;
+}
+
+.shop-for {
+  display: flex;
+}
+.shop-for div {
+  display: flex;
+  flex-direction: column;
+}
+.shop-for div img {
+  width: 100%;
+}
+
+.shop-for {
+  display: flex;
+}
+.shop-for div {
+  display: flex;
+  flex-direction: column;
+}
+.shop-for div img {
+  width: 100%;
+}
+
+.general-collection {
+  display: flex;
+}
+.general-collection div {
+  display: flex;
+  flex-direction: column;
+}
+.general-collection div img {
+  width: 100%;
+}
+
+.general-collection-title {
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-top: 7px;
+}
+.general-collection-title h4 {
+  float: left;
+}
+.general-collection-title a {
+  float: right;
+}
+
+.winter-collection {
+  display: flex;
+}
+.winter-collection .content {
+  vertical-align: middle;
+}
+.winter-collection .content p {
+  justify-content: left;
+  color: #9aa1a7;
+  font-size: 20px;
+  padding-right: 20px;
+}
+.winter-collection .content h4 {
+  font-size: 35px;
+  margin-bottom: 25px;
+}
+.winter-collection .content button {
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  background-color: black;
+  color: white;
+  border-radius: 4px;
+}
+
+.video-row .video-col video {
+  width: 100%;
+  height: 150%;
+}
+
+.compliments {
+  margin-top: 10px;
+  background-color: #F1F1F0;
+}
+.compliments .compliments-title {
+  text-align: center;
+  font-size: 1em;
+  font-weight: 700;
+  line-height: 1;
+}
+.compliments .compliment {
+  text-align: justify;
+  color: #8f8f8f;
+  padding-left: 35%;
+  padding-right: 35%;
+}
+
+.compliments-style {
+  font-size: 14px;
+  color: #8C907E;
+  text-align: center;
+}
+
+blockquote {
+  display: block;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  margin-inline-start: 40px;
+  margin-inline-end: 40px;
+  unicode-bidi: isolate;
+  font-size: 2.5em;
+  margin: 0;
+}
+
+.blog-posts .blog-post-type {
+  color: #6C757D;
+}
+.blog-posts .blog-post-title {
+  font-size: 1.8rem;
+}
+.blog-posts .blog-post-subtitle {
+  color: #adb5bd;
+}
+
+.brands-images {
+  display: flex;
+  width: 100%;
+}
+
+.news-letter {
+  padding-left: 35%;
+  padding-right: 35%;
+  padding-bottom: 5%;
+  background-color: #F1F1F0;
+}
+.news-letter p {
+  text-align: center;
+  font-size: 20px;
+  padding-top: 100px;
+}
+.news-letter input {
+  width: 100%;
+  height: 30px;
+  margin-top: 20px;
+}
+.news-letter button {
+  background-color: black;
+  color: white;
+  text-align: center;
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 4px;
+}
+
+.images-with-no-gap {
+  display: flex;
+  gap: 0;
+}
+
+.kaira h2 {
+  font-size: 25px;
+}
+.kaira p {
+  color: #9aa1a7;
+}
+
+.quick-links h2 {
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+.quick-links a {
+  color: black;
+}
+
+.contact-us h2 {
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+.contact-us .suggestion-text {
+  color: #9aa1a7;
+  font-size: 19px;
+}
+.contact-us p {
+  font-size: 15px;
+}
+
+.footer-row-with-container-bigger-margins {
+  margin-left: 40px;
+  margin-right: 40px;
+}
+
+.footer p {
+  color: #9aa1a7;
+}
+.footer .footer-black {
+  color: black;
+}
+.footer img {
+  width: 20px;
+  height: 20px;
+  margin-right: 1px;
+}
+
+.footer-copyright {
+  font-size: 17px;
+}/*# sourceMappingURL=styles.css.map */
