@@ -1,32 +1,46 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>My UI/UX Project</title>
-        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-
-        <!-- jQuery library -->
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-
-        <!-- Latest compiled JavaScript -->
-        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" />
         <link rel="stylesheet" href="styles.css">      
     </head>
     <body>
         <header>
-            <img src="./images/logo.png" id="logo"/>
-            <nav class="navbar navbar-expand-lg navbar-light bg-light">
-                <div class="container nav-container">
-                    <ul class="navbar-nav mx-auto">
+            <nav class="navbar navbar-default">
+              <div class="container-fluid">
+                <div class="navbar-header">
+                  <button
+                    type="button"
+                    class="navbar-toggle collapsed"
+                    data-toggle="collapse"
+                    data-target="#navbar-collapse-1"
+                    aria-expanded="false"
+                  >
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                  </button>
+                </div>
+        
+                <div class="collapse navbar-collapse" id="navbar-collapse-1">
+                    <ul class="navbar-nav mx-auto sadiq-navbar">
                         <li><a href="./index.html">Home</a> |</li>
-                        <li><a href="./about.html">About US</a> |</li>
-                        <li><a href="./contact-us.html">Contact US</a></li>
+                        <li><a href="./about.html">About US</a> | </li>
+                        <li><a href="./contact-us.html">Contact US</a> | </li>
+                        <li><a href="#">Whishlist(0)</a> | </li>
+                        <li><a href="#">Cart(0)</a> | </li>
+                        <li><img src="./images/search.png" id="search"/>Search</li>
                 </ul>
                 </div>
+              </div>
+              
             </nav>
-            <a href="#">Whishlist(0)</a>
-            <a href="#">Cart(0)</a>
-            <img src="" id="search"/>
-        </header>
+            
+          </header>
         <div class="container-fluid">
             <img class="about-us-banner" src="./images/banner-image-1.jpg" />
             <div class="row row-with-container-margins">
@@ -34,5 +48,7 @@
                 <p>We are an ecommerce site. Buy anything you like!</p>
             </div>
         </div>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
     </body>
 </html>
